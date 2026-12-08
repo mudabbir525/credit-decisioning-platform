@@ -65,7 +65,7 @@ The result: PSI crosses 0.10 in month 8 and 0.25 in month 10. Gini drifts down f
 
 ## Run it, step by step
 
-1. `python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`
+1. `python -m venv .venv && source .venv/bin/activate && pip install -r requirements-full.txt`
 2. `pytest` (31 tests: scoring maths, policy rules, validation, currency, PSI and Gini against hand calculations, the HTTP functions, the SQLite service and a small training run).
 3. `python -m training.train` to rebuild the model files. Change `POLICY` in `training/train.py` and rerun to see approval and default rates move.
 4. `python scripts/dev_server.py` in one terminal, `cd web && npm install && npm run dev` in another, then open http://localhost:5173.

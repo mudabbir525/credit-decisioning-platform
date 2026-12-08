@@ -45,7 +45,7 @@ The complex model is barely better than the scorecard, so the scorecard wins bec
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-full.txt
 pytest                                   # 31 tests
 
 python -m training.train                 # retrain: rewrites decisioning/model.json and monitoring.json
