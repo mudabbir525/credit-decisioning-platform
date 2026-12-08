@@ -1,0 +1,15 @@
+{
+ "base": "GBP",
+ "as_of": "2026-12-07",
+ "source": "European Central Bank reference rates via frankfurter.dev (units per 1 GBP)",
+ "rates": {
+  "GBP": 1.0,
+  "AUD": 1.9699,
+  "CAD": 1.8462,
+  "CHF": 1.1066,
+  "EUR": 1.1952,
+  "INR": 120.41,
+  "JPY": 208.33,
+  "USD": 1.2986
+ }
+}
