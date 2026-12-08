@@ -1,0 +1,392 @@
+{
+ "version": "1.0",
+ "scaling": {
+  "base_score": 600,
+  "base_odds": 50,
+  "pdo": 20,
+  "offset": 487.1228762045055
+ },
+ "intercept_points": 552.8867795390385,
+ "features": [
+  {
+   "name": "credit_score",
+   "label": "Credit score",
+   "type": "numeric",
+   "bins": [
+    {
+     "label": "under 570",
+     "lower": null,
+     "upper": 570.0,
+     "woe": -0.9684,
+     "share": 0.1968,
+     "bad_rate": 0.213,
+     "points": -25.9
+    },
+    {
+     "label": "570 to under 623",
+     "lower": 570.0,
+     "upper": 623.0,
+     "woe": -0.2266,
+     "share": 0.2017,
+     "bad_rate": 0.1142,
+     "points": -6.1
+    },
+    {
+     "label": "623 to under 667",
+     "lower": 623.0,
+     "upper": 667.0,
+     "woe": 0.2778,
+     "share": 0.1986,
+     "bad_rate": 0.0722,
+     "points": 7.4
+    },
+    {
+     "label": "667 to under 719",
+     "lower": 667.0,
+     "upper": 719.0,
+     "woe": 0.7825,
+     "share": 0.2015,
+     "bad_rate": 0.0448,
+     "points": 20.9
+    },
+    {
+     "label": "719 or more",
+     "lower": 719.0,
+     "upper": null,
+     "woe": 1.4272,
+     "share": 0.2014,
+     "bad_rate": 0.024,
+     "points": 38.2
+    }
+   ],
+   "information_value": 0.62
+  },
+  {
+   "name": "credit_utilisation",
+   "label": "Share of credit limits used",
+   "type": "numeric",
+   "bins": [
+    {
+     "label": "under 19%",
+     "lower": null,
+     "upper": 0.194,
+     "woe": 0.8262,
+     "share": 0.1946,
+     "bad_rate": 0.043,
+     "points": 20.7
+    },
+    {
+     "label": "19% to under 31%",
+     "lower": 0.194,
+     "upper": 0.312,
+     "woe": 0.393,
+     "share": 0.1959,
+     "bad_rate": 0.0648,
+     "points": 9.8
+    },
+    {
+     "label": "31% to under 43%",
+     "lower": 0.312,
+     "upper": 0.428,
+     "woe": 0.1463,
+     "share": 0.1959,
+     "bad_rate": 0.0815,
+     "points": 3.7
+    },
+    {
+     "label": "43% to under 57%",
+     "lower": 0.428,
+     "upper": 0.568,
+     "woe": -0.1775,
+     "share": 0.1973,
+     "bad_rate": 0.1093,
+     "points": -4.4
+    },
+    {
+     "label": "57% or more",
+     "lower": 0.568,
+     "upper": null,
+     "woe": -0.669,
+     "share": 0.1964,
+     "bad_rate": 0.1671,
+     "points": -16.7
+    },
+    {
+     "label": "Missing",
+     "missing": true,
+     "woe": 0.0681,
+     "share": 0.0199,
+     "bad_rate": 0.087,
+     "points": 1.7
+    }
+   ],
+   "information_value": 0.247
+  },
+  {
+   "name": "missed_payments_12m",
+   "label": "Missed payments, last 12 months",
+   "type": "numeric",
+   "bins": [
+    {
+     "label": "0",
+     "lower": null,
+     "upper": 1,
+     "woe": 0.3154,
+     "share": 0.4813,
+     "bad_rate": 0.0697,
+     "points": 7.6
+    },
+    {
+     "label": "1",
+     "lower": 1,
+     "upper": 2,
+     "woe": -0.0464,
+     "share": 0.3509,
+     "bad_rate": 0.0972,
+     "points": -1.1
+    },
+    {
+     "label": "2",
+     "lower": 2,
+     "upper": 3,
+     "woe": -0.4482,
+     "share": 0.1268,
+     "bad_rate": 0.1385,
+     "points": -10.8
+    },
+    {
+     "label": "3 or more",
+     "lower": 3,
+     "upper": null,
+     "woe": -0.8501,
+     "share": 0.041,
+     "bad_rate": 0.1937,
+     "points": -20.5
+    }
+   ],
+   "information_value": 0.115
+  },
+  {
+   "name": "repayment_to_income",
+   "label": "Repayments as a share of income",
+   "type": "numeric",
+   "bins": [
+    {
+     "label": "under 6%",
+     "lower": null,
+     "upper": 0.058,
+     "woe": 0.3825,
+     "share": 0.195,
+     "bad_rate": 0.0655,
+     "points": 12.1
+    },
+    {
+     "label": "6% to under 9%",
+     "lower": 0.058,
+     "upper": 0.093,
+     "woe": 0.2,
+     "share": 0.2011,
+     "bad_rate": 0.0776,
+     "points": 6.3
+    },
+    {
+     "label": "9% to under 13%",
+     "lower": 0.093,
+     "upper": 0.131,
+     "woe": 0.1266,
+     "share": 0.1996,
+     "bad_rate": 0.083,
+     "points": 4.0
+    },
+    {
+     "label": "13% to under 19%",
+     "lower": 0.131,
+     "upper": 0.194,
+     "woe": -0.0032,
+     "share": 0.2023,
+     "bad_rate": 0.0934,
+     "points": -0.1
+    },
+    {
+     "label": "19% or more",
+     "lower": 0.194,
+     "upper": null,
+     "woe": -0.5024,
+     "share": 0.202,
+     "bad_rate": 0.1452,
+     "points": -15.9
+    }
+   ],
+   "information_value": 0.097
+  },
+  {
+   "name": "employment_years",
+   "label": "Years in current job",
+   "type": "numeric",
+   "bins": [
+    {
+     "label": "under 2.9",
+     "lower": null,
+     "upper": 2.9,
+     "woe": -0.0832,
+     "share": 0.1891,
+     "bad_rate": 0.1005,
+     "points": -2.1
+    },
+    {
+     "label": "2.9 to under 4.7",
+     "lower": 2.9,
+     "upper": 4.7,
+     "woe": -0.1146,
+     "share": 0.1919,
+     "bad_rate": 0.1033,
+     "points": -2.9
+    },
+    {
+     "label": "4.7 to under 6.7",
+     "lower": 4.7,
+     "upper": 6.7,
+     "woe": -0.0061,
+     "share": 0.1914,
+     "bad_rate": 0.0937,
+     "points": -0.2
+    },
+    {
+     "label": "6.7 to under 9.7",
+     "lower": 6.7,
+     "upper": 9.7,
+     "woe": 0.0737,
+     "share": 0.1901,
+     "bad_rate": 0.0871,
+     "points": 1.9
+    },
+    {
+     "label": "9.7 or more",
+     "lower": 9.7,
+     "upper": null,
+     "woe": 0.1797,
+     "share": 0.1965,
+     "bad_rate": 0.0791,
+     "points": 4.6
+    },
+    {
+     "label": "Missing",
+     "missing": true,
+     "woe": -0.1366,
+     "share": 0.0409,
+     "bad_rate": 0.1051,
+     "points": -3.5
+    }
+   ],
+   "information_value": 0.012
+  },
+  {
+   "name": "home_ownership",
+   "label": "Home",
+   "type": "categorical",
+   "bins": [
+    {
+     "label": "rent",
+     "value": "rent",
+     "woe": -0.1813,
+     "share": 0.379,
+     "bad_rate": 0.1097,
+     "points": -5.8
+    },
+    {
+     "label": "mortgage",
+     "value": "mortgage",
+     "woe": 0.1155,
+     "share": 0.4527,
+     "bad_rate": 0.0839,
+     "points": 3.7
+    },
+    {
+     "label": "own",
+     "value": "own",
+     "woe": 0.1521,
+     "share": 0.1682,
+     "bad_rate": 0.081,
+     "points": 4.9
+    }
+   ],
+   "information_value": 0.023
+  }
+ ],
+ "policy": {
+  "approve_pd": 0.07,
+  "decline_pd": 0.2,
+  "max_repayment_to_income": 0.45,
+  "min_income": 9000,
+  "max_loan": 40000,
+  "refer_missed_payments": 4
+ },
+ "metrics": {
+  "gini": 0.556,
+  "ks": 0.427,
+  "auc": 0.778,
+  "train_rows": 30000,
+  "test_rows": 10000,
+  "default_rate": 0.0932,
+  "challenger_gini": 0.565,
+  "policy": {
+   "approve_rate": 0.5389,
+   "refer_rate": 0.3163,
+   "decline_rate": 0.1448,
+   "default_rate_approved": 0.0325,
+   "default_rate_all": 0.0932
+  },
+  "calibration": [
+   {
+    "decile": 1,
+    "predicted": 0.0117,
+    "actual": 0.008
+   },
+   {
+    "decile": 2,
+    "predicted": 0.0205,
+    "actual": 0.018
+   },
+   {
+    "decile": 3,
+    "predicted": 0.0293,
+    "actual": 0.027
+   },
+   {
+    "decile": 4,
+    "predicted": 0.04,
+    "actual": 0.042
+   },
+   {
+    "decile": 5,
+    "predicted": 0.053,
+    "actual": 0.05
+   },
+   {
+    "decile": 6,
+    "predicted": 0.0708,
+    "actual": 0.068
+   },
+   {
+    "decile": 7,
+    "predicted": 0.0947,
+    "actual": 0.091
+   },
+   {
+    "decile": 8,
+    "predicted": 0.1277,
+    "actual": 0.123
+   },
+   {
+    "decile": 9,
+    "predicted": 0.1793,
+    "actual": 0.191
+   },
+   {
+    "decile": 10,
+    "predicted": 0.306,
+    "actual": 0.314
+   }
+  ]
+ }
+}

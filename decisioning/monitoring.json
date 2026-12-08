@@ -1,0 +1,251 @@
+{
+ "note": "Synthetic monthly batches. Months 1-5 match training; from month 6 a simulated downturn builds.",
+ "thresholds": {
+  "psi_watch": 0.1,
+  "psi_alert": 0.25,
+  "gini_floor": 0.496
+ },
+ "baseline_gini": 0.556,
+ "months": [
+  {
+   "month": 1,
+   "stress": 0.0,
+   "psi_score": 0.002,
+   "feature_psi": {
+    "credit_score": 0.0005,
+    "credit_utilisation": 0.0011,
+    "missed_payments_12m": 0.0014,
+    "repayment_to_income": 0.0019,
+    "employment_years": 0.0005,
+    "home_ownership": 0.0002
+   },
+   "gini": 0.5005,
+   "ks": 0.3834,
+   "approval_rate": 0.5371,
+   "predicted_pd": 0.0932,
+   "actual_default_rate": 0.0974,
+   "mean_score": 565.0,
+   "status": "stable"
+  },
+  {
+   "month": 2,
+   "stress": 0.0,
+   "psi_score": 0.001,
+   "feature_psi": {
+    "credit_score": 0.0006,
+    "credit_utilisation": 0.0002,
+    "missed_payments_12m": 0.0003,
+    "repayment_to_income": 0.0006,
+    "employment_years": 0.0005,
+    "home_ownership": 0.0001
+   },
+   "gini": 0.5358,
+   "ks": 0.4188,
+   "approval_rate": 0.5379,
+   "predicted_pd": 0.0924,
+   "actual_default_rate": 0.0816,
+   "mean_score": 565.4,
+   "status": "stable"
+  },
+  {
+   "month": 3,
+   "stress": 0.0,
+   "psi_score": 0.0013,
+   "feature_psi": {
+    "credit_score": 0.0002,
+    "credit_utilisation": 0.0006,
+    "missed_payments_12m": 0.0016,
+    "repayment_to_income": 0.0004,
+    "employment_years": 0.0003,
+    "home_ownership": 0.0006
+   },
+   "gini": 0.5061,
+   "ks": 0.379,
+   "approval_rate": 0.5456,
+   "predicted_pd": 0.0921,
+   "actual_default_rate": 0.0892,
+   "mean_score": 565.7,
+   "status": "stable"
+  },
+  {
+   "month": 4,
+   "stress": 0.0,
+   "psi_score": 0.0024,
+   "feature_psi": {
+    "credit_score": 0.0008,
+    "credit_utilisation": 0.0006,
+    "missed_payments_12m": 0.0001,
+    "repayment_to_income": 0.001,
+    "employment_years": 0.001,
+    "home_ownership": 0.0
+   },
+   "gini": 0.5663,
+   "ks": 0.4396,
+   "approval_rate": 0.547,
+   "predicted_pd": 0.0921,
+   "actual_default_rate": 0.0904,
+   "mean_score": 565.7,
+   "status": "stable"
+  },
+  {
+   "month": 5,
+   "stress": 0.0,
+   "psi_score": 0.0004,
+   "feature_psi": {
+    "credit_score": 0.0012,
+    "credit_utilisation": 0.0008,
+    "missed_payments_12m": 0.0004,
+    "repayment_to_income": 0.0003,
+    "employment_years": 0.0003,
+    "home_ownership": 0.0002
+   },
+   "gini": 0.5412,
+   "ks": 0.4064,
+   "approval_rate": 0.5417,
+   "predicted_pd": 0.0927,
+   "actual_default_rate": 0.0927,
+   "mean_score": 565.3,
+   "status": "stable"
+  },
+  {
+   "month": 6,
+   "stress": 0.14,
+   "psi_score": 0.0092,
+   "feature_psi": {
+    "credit_score": 0.0053,
+    "credit_utilisation": 0.0053,
+    "missed_payments_12m": 0.005,
+    "repayment_to_income": 0.0006,
+    "employment_years": 0.001,
+    "home_ownership": 0.0001
+   },
+   "gini": 0.5458,
+   "ks": 0.4093,
+   "approval_rate": 0.5051,
+   "predicted_pd": 0.1002,
+   "actual_default_rate": 0.108,
+   "mean_score": 562.4,
+   "status": "stable"
+  },
+  {
+   "month": 7,
+   "stress": 0.29,
+   "psi_score": 0.0432,
+   "feature_psi": {
+    "credit_score": 0.0167,
+    "credit_utilisation": 0.0326,
+    "missed_payments_12m": 0.0271,
+    "repayment_to_income": 0.0001,
+    "employment_years": 0.0007,
+    "home_ownership": 0.0013
+   },
+   "gini": 0.5142,
+   "ks": 0.3925,
+   "approval_rate": 0.4585,
+   "predicted_pd": 0.1114,
+   "actual_default_rate": 0.1254,
+   "mean_score": 558.7,
+   "status": "stable"
+  },
+  {
+   "month": 8,
+   "stress": 0.43,
+   "psi_score": 0.1092,
+   "feature_psi": {
+    "credit_score": 0.0511,
+    "credit_utilisation": 0.0645,
+    "missed_payments_12m": 0.0607,
+    "repayment_to_income": 0.0007,
+    "employment_years": 0.0009,
+    "home_ownership": 0.0053
+   },
+   "gini": 0.4862,
+   "ks": 0.3667,
+   "approval_rate": 0.4055,
+   "predicted_pd": 0.1239,
+   "actual_default_rate": 0.1479,
+   "mean_score": 554.7,
+   "status": "watch"
+  },
+  {
+   "month": 9,
+   "stress": 0.57,
+   "psi_score": 0.1699,
+   "feature_psi": {
+    "credit_score": 0.0661,
+    "credit_utilisation": 0.1371,
+    "missed_payments_12m": 0.0936,
+    "repayment_to_income": 0.0001,
+    "employment_years": 0.0005,
+    "home_ownership": 0.0086
+   },
+   "gini": 0.5149,
+   "ks": 0.3761,
+   "approval_rate": 0.381,
+   "predicted_pd": 0.1333,
+   "actual_default_rate": 0.1658,
+   "mean_score": 552.1,
+   "status": "watch"
+  },
+  {
+   "month": 10,
+   "stress": 0.71,
+   "psi_score": 0.2821,
+   "feature_psi": {
+    "credit_score": 0.1169,
+    "credit_utilisation": 0.2036,
+    "missed_payments_12m": 0.1663,
+    "repayment_to_income": 0.0002,
+    "employment_years": 0.0008,
+    "home_ownership": 0.0105
+   },
+   "gini": 0.4764,
+   "ks": 0.3517,
+   "approval_rate": 0.3289,
+   "predicted_pd": 0.1441,
+   "actual_default_rate": 0.1826,
+   "mean_score": 548.6,
+   "status": "alert"
+  },
+  {
+   "month": 11,
+   "stress": 0.86,
+   "psi_score": 0.3975,
+   "feature_psi": {
+    "credit_score": 0.167,
+    "credit_utilisation": 0.3102,
+    "missed_payments_12m": 0.2266,
+    "repayment_to_income": 0.0003,
+    "employment_years": 0.0002,
+    "home_ownership": 0.0133
+   },
+   "gini": 0.477,
+   "ks": 0.3607,
+   "approval_rate": 0.2941,
+   "predicted_pd": 0.156,
+   "actual_default_rate": 0.2193,
+   "mean_score": 545.5,
+   "status": "alert"
+  },
+  {
+   "month": 12,
+   "stress": 1.0,
+   "psi_score": 0.5485,
+   "feature_psi": {
+    "credit_score": 0.2221,
+    "credit_utilisation": 0.4401,
+    "missed_payments_12m": 0.3087,
+    "repayment_to_income": 0.0005,
+    "employment_years": 0.0002,
+    "home_ownership": 0.0204
+   },
+   "gini": 0.4609,
+   "ks": 0.3454,
+   "approval_rate": 0.2609,
+   "predicted_pd": 0.1687,
+   "actual_default_rate": 0.2526,
+   "mean_score": 542.1,
+   "status": "alert"
+  }
+ ]
+}
