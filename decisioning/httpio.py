@@ -1,9 +1,5 @@
-"""Shared helpers for the serverless functions (the leading underscore keeps this off the URL list)."""
+"""Small response helper shared by the serverless functions."""
 import json
-import os
-import sys
-
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 
 def send(handler, status: int, body: dict, cache: str = "no-store"):

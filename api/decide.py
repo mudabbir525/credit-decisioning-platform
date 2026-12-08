@@ -1,13 +1,16 @@
 """POST /api/decide: score one loan application and return the decision with reasons."""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+
 import json
 from http.server import BaseHTTPRequestHandler
 
-from _http import send  # noqa: E402  (path is set up inside _http)
-
+from decisioning.httpio import send  # noqa: E402
 from decisioning.engine import decide_application  # noqa: E402
 
 MAX_BODY = 10_000
-
 
 class handler(BaseHTTPRequestHandler):
     def do_OPTIONS(self):
